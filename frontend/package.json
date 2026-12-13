@@ -1,6 +1,12 @@
 {
   "name": "sales-sleuth-ui",
   "private": true,
+  "author": "Aditya Singh (https://github.com/adityasinghmann)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adityasinghmann/sales-sleuth.git",
+    "directory": "frontend"
+  },
   "version": "1.0.0",
   "type": "module",
   "scripts": {

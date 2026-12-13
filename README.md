@@ -6,9 +6,7 @@
 
 It writes its own database queries to find **what** happened, then reads company reports to find out **why**.
 
-[![Live demo](https://img.shields.io/badge/Live_demo-Try_it_now-338ced?style=for-the-badge&logo=vercel&logoColor=white)](https://sales-sleuth-two.vercel.app)
-
-**https://sales-sleuth-two.vercel.app**
+[View on GitHub](https://github.com/adityasinghmann/sales-sleuth) · [Aditya Singh](https://github.com/adityasinghmann)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -128,8 +126,8 @@ The tests use an in-memory database and a scripted model, so they need no keys o
 ## Run the evaluation
 
 ```bash
-python -m evals.run                                          # with your keys in .env
-python -m evals.run --url https://sales-sleuth-two.vercel.app   # against the live app
+python -m evals.run                       # with your keys in .env
+python -m evals.run --url "$DEPLOYMENT_URL"   # set DEPLOYMENT_URL to your running app
 ```
 
 Add `--resume` to continue after hitting a rate limit.
@@ -150,4 +148,4 @@ Add `--resume` to continue after hitting a rate limit.
 
 ## Contributor
 
-Aditya Singh
+[Aditya Singh (@adityasinghmann)](https://github.com/adityasinghmann)
