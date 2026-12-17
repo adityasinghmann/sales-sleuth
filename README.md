@@ -6,7 +6,7 @@
 
 It writes its own database queries to find **what** happened, then reads company reports to find out **why**.
 
-[View on GitHub](https://github.com/adityasinghmann/sales-sleuth) · [Aditya Singh](https://github.com/adityasinghmann)
+[View on GitHub](https://github.com/adityasinghmann/sales-sleuth) · Sole developer — [Aditya Singh Maan](https://github.com/adityasinghmann)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -146,6 +146,6 @@ Add `--resume` to continue after hitting a rate limit.
 - Each question is independent: the agent does not remember earlier ones.
 - The free Gemini tier has daily limits, so a busy day can pause the demo.
 
-## Contributor
+## Sole developer
 
-[Aditya Singh (@adityasinghmann)](https://github.com/adityasinghmann)
+[Aditya Singh Maan (@adityasinghmann)](https://github.com/adityasinghmann)
