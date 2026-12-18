@@ -6,7 +6,7 @@
 
 It writes its own database queries to find **what** happened, then reads company reports to find out **why**.
 
-[View on GitHub](https://github.com/adityasinghmann/sales-sleuth) · Sole developer — [Aditya Singh Maan](https://github.com/adityasinghmann)
+[**Try the live demo**](https://sales-sleuth-five.vercel.app/) · [View on GitHub](https://github.com/adityasinghmann/sales-sleuth) · Sole developer — [Aditya Singh Maan](https://github.com/adityasinghmann)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -15,13 +15,13 @@ It writes its own database queries to find **what** happened, then reads company
 ![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?logo=mongodb&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 
-<img src="docs/demo.webp" alt="SalesSleuth investigating why sales dropped in April" width="880">
+<a href="https://sales-sleuth-five.vercel.app/"><img src="docs/demo.webp" alt="SalesSleuth investigating why sales dropped in April" width="880"></a>
 
 </div>
 
 ## What it does
 
-Ask *"Why did sales drop in April?"* and the agent:
+[Open SalesSleuth](https://sales-sleuth-five.vercel.app/) and ask *"Why did sales drop in April?"* and the agent:
 
 1. **queries** 6,376 orders to confirm the drop,
 2. **searches** the company's reports for an explanation,
@@ -134,7 +134,7 @@ Add `--resume` to continue after hitting a rate limit.
 
 ## Deploy to Vercel
 
-1. Import the whole repository in Vercel (not just `frontend`), with the preset set to **Other**. [`vercel.json`](vercel.json) describes the build.
+1. Import the repository root in Vercel and select **Services**. [`vercel.json`](vercel.json) routes `/api/*` to FastAPI and all other paths to the Vite frontend.
 2. Add two environment variables: `MONGODB_URI` and `GOOGLE_API_KEY`.
 3. In Atlas, under **Network Access**, allow `0.0.0.0/0`, because Vercel's IP addresses change.
 4. Deploy.
